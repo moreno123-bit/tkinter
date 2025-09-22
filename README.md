@@ -99,8 +99,6 @@
 
 ## 🎯 Ejemplo: Aplicación de Agenda Personal (Hecha con Tkinter)
 
-- Requerimientos funcionales:
-
 - El sistema debe permitir al usuario agregar un contacto con nombre, teléfono y correo electrónico.
 
 - El sistema debe permitir visualizar los contactos en una lista.
