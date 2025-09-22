@@ -1,9 +1,9 @@
 # tkinter
-## ✅ ¿Qué es Tkinter?
+## ¿Qué es Tkinter?
 
 - Tkinter es la biblioteca estándar de Python para crear interfaces gráficas de usuario (GUI). Se basa en la biblioteca Tk y proporciona una forma rápida y sencilla de construir ventanas, botones, cuadros de texto, menús, etc.
 
-## 📋 Requerimientos Funcionales de Tkinter
+## Requerimientos Funcionales de Tkinter
 
 - Los requerimientos funcionales de una biblioteca como Tkinter pueden definirse en términos de capacidades que ofrece al desarrollador para implementar interfaces gráficas. Aquí te dejo una lista estructurada:
 
@@ -97,7 +97,7 @@
 
 - Si estás escribiendo los requerimientos funcionales de un sistema hecho con Tkinter, podrías hacerlo así:
 
-## 🎯 Ejemplo: Aplicación de Agenda Personal (Hecha con Tkinter)
+## Ejemplo: Aplicación de Agenda Personal (Hecha con Tkinter)
 
 - El sistema debe permitir al usuario agregar un contacto con nombre, teléfono y correo electrónico.
 
